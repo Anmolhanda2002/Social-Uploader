@@ -1,0 +1,2 @@
+import PerformanceChart from "@/components/PerformanceChart";
+export default function AnalyticsPage(){return <div className="page"><div className="page-head"><div><h1>Analytics</h1><p>Track performance across connected platforms.</p></div></div><div className="card"><div className="card-head"><div><h2>Reach & Engagement</h2><span>Connect platform analytics APIs for live data.</span></div></div><PerformanceChart/></div></div>}

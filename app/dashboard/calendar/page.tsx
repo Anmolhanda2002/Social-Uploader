@@ -1,0 +1,1 @@
+export default function CalendarPage(){return <div className="page"><div className="page-head"><div><h1>Content Calendar</h1><p>Plan scheduled posts across your platforms.</p></div></div><div className="card"><div className="empty">Calendar UI placeholder — connect scheduled posts from the <code>/api/posts</code> endpoint here.</div></div></div>}
